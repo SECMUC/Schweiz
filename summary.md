@@ -1,5 +1,5 @@
 ## 🇨🇭 Polizei-Monitor Schweiz
-**Datum:** 2026-11-28  
+**Datum:** 2026-11-29  
 **Neue Einträge:** 0  
 **Gesamt im Archiv:** 5000
 
