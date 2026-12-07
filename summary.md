@@ -1,6 +1,6 @@
 ## 🇨🇭 Polizei-Monitor Schweiz
-**Datum:** 2026-12-06  
-**Neue Einträge:** 236  
+**Datum:** 2026-12-07  
+**Neue Einträge:** 239  
 **Gesamt im Archiv:** 5000
 
 ### Kantone (heutiger Lauf)
@@ -9,6 +9,9 @@
 - **Bern**: 2
 - **St. Gallen**: 2
 - **Aargau**: 2
+- **Jura**: 1
+- **Nidwalden**: 1
+- **Genf**: 1
 - **Zürich**: 1
 - **Basel-Landschaft**: 1
 - **Luzern**: 1
