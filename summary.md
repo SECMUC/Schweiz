@@ -1,10 +1,10 @@
 ## 🇨🇭 Polizei-Monitor Schweiz
-**Datum:** 2026-12-28  
-**Neue Einträge:** 251  
+**Datum:** 2026-12-29  
+**Neue Einträge:** 249  
 **Gesamt im Archiv:** 5000
 
 ### Kantone (heutiger Lauf)
-- **Schweiz**: 232
+- **Schweiz**: 230
 - **Freiburg**: 3
 - **Zürich**: 3
 - **Solothurn**: 3
